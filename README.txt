@@ -1,0 +1,1 @@
+Stock Predictor Pro — AP\nDeploy stock_predictor_pro_ap.py on Streamlit Cloud. Set FMP_API_KEY in secrets for better data.
